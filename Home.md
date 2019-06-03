@@ -1,1 +1,1 @@
-An attempt to store my notes of papers I read in a GitHub wiki.
+A pilot attempt to create a sharable and editable annotated bibliography on GitHub. Despite that currently no one collaborates with me, I want to test whether this approach can promote my reading efficiency, and even open science, education accessibility, and time-saving collaborative reading in the future.
