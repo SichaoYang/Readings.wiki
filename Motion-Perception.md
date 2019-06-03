@@ -1,3 +1,9 @@
+# [Discovering hierarchical motion structure](https://www.sciencedirect.com/science/article/pii/S0042698915000814)
+### Reference
+Gershman, S. J., Tenenbaum, J. B., & Jäkel, F. (2016). Discovering hierarchical motion structure. _Vision Research, 126_, 232-241.
+### Abstract
+Scenes filled with moving objects are often hierarchically organized: the motion of a migrating goose is nested within the flight pattern of its flock, the motion of a car is nested within the traffic pattern of other cars on the road, the motion of body parts are nested in the motion of the body. Humans perceive hierarchical structure even in stimuli with two or three moving dots. An influential theory of hierarchical motion perception holds that the visual system performs a “vector analysis” of moving objects, decomposing them into common and relative motions. However, this theory does not specify how to resolve ambiguity when a scene admits more than one vector analysis. We describe a Bayesian theory of vector analysis and show that it can account for classic results from dot motion experiments, as well as new experimental data. Our theory takes a step towards understanding how moving scenes are parsed into objects.
+
 # [Explaining human multiple object tracking as resource-constrained approximate inference in a dynamic probabilistic model](http://papers.nips.cc/paper/3828-explaining-human-multiple-object-tracking-as-resource-constrained-approximate-inference-in)
 ### Reference
 Vul, E., Alvarez, G., Tenenbaum, J. B., & Black, M. J. (2009). Explaining human multiple object tracking as resource-constrained approximate inference in a dynamic probabilistic model. _Advances in Neural Information Processing Systems, 22_, 1955-1963.
@@ -6,15 +12,22 @@ Vul, E., Alvarez, G., Tenenbaum, J. B., & Black, M. J. (2009). Explaining human 
 ### Introduction
 **Multiple object tracking** (MOT) task: track targets among haphazardly moving objects.  
 Tracking patterns:  
-+ speed + accuracy - [(Alvarez & Franconeri, 2007)](#how-many-objects-can-you-track-evidence-for-a-resource-limited-attentive-tracking-mechanism) ==>
-+ interobject crowding + accuracy - [(Franconeri, Lin, Enns, Pylyshyn, & Fisher, 2008)](#evidence-against-a-speed-limit-in-multiple-object-tracking)
-+ nonpredictive [(Keane & Pylyshyn, 2006)](#is-motion-extrapolation-employed-in-multiple-object-tracking-tracking-as-a-low-level-non-predictive-function)
-+ limited feature binding [(Makovski & Jiang, 2009)](#feature-binding-in-attentive-tracking-of-distinct-objects)
++ **speed** + accuracy - [(Alvarez & Franconeri, 2007)](#how-many-objects-can-you-track-evidence-for-a-resource-limited-attentive-tracking-mechanism) ==>
++ **interobject crowding** + accuracy - [(Franconeri, Lin, Enns, Pylyshyn, & Fisher, 2008)](#evidence-against-a-speed-limit-in-multiple-object-tracking)
++ **nonpredictive** [(Keane & Pylyshyn, 2006)](#is-motion-extrapolation-employed-in-multiple-object-tracking-tracking-as-a-low-level-non-predictive-function)
++ limited **feature binding** [(Makovski & Jiang, 2009)](#feature-binding-in-attentive-tracking-of-distinct-objects)
   
-High-level, task-dependent, flexible limitations: attention, working memory  
-Low-level, task-independent, perceptual limitations: visual acuity (retina resolution), noise in velocity perception (motion-discrimination thresholds)  
+**High-level, flexible, cognitive limitations**: attention, working memory  
+**Low-level, task-independent, perceptual limitations**: visual acuity (retina resolution), noise in velocity perception (motion-discrimination thresholds)  
 
-Flow: Bayesian multi-target tracking framework ==implement==> Rao-Blackwellized particle filtering ==> optimal object tracker ==> perceptual sources of uncertainty
+Logic: **Rao-Blackwellized particle filtering** ==implement==> **Bayesian multi-target tracking framework** ==> **optimal multi-target tracker** ==> **perceptual uncertainty** ==> **cognitive limitations**
+###  Optimal multiple object tracking
+
+# [Online Multi-Target Tracking Using Recurrent Neural Networks](https://www.aaai.org/ocs/index.php/AAAI/AAAI17/paper/viewPaper/14184)
+### Reference
+Milan, A., Rezatofighi, S. H., Dick, A., Reid, I., & Schindler, K. (2017). Online multi-target tracking using recurrent neural networks. _AAAI Conference on Artificial Intelligence, 31_, 4225-4232.
+### Abstract
+We present a novel approach to online multi-target tracking based on recurrent neural networks (RNNs). Tracking multiple objects in real-world scenes involves many challenges, including a) **an a-priori unknown and time-varying number of targets**, b) **a continuous state estimation of all present targets**, and c) **a discrete combinatorial problem of data association**. Most previous methods involve complex models that require tedious tuning of parameters. Here, we propose for the first time, an **end-to-end** learning approach for online multi-target tracking. Existing deep learning methods are not designed for the above challenges and cannot be trivially applied to the task. Our solution addresses all of the above points in a principled way. Experiments on both synthetic and real data show promising results obtained at ~300 Hz on a standard CPU, and pave the way towards future research in this direction.
 
 # [How many objects can you track?: Evidence for a resource-limited attentive tracking mechanism](https://jov.arvojournals.org/article.aspx?articleid=2121950)
 ### Reference
