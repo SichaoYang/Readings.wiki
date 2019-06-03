@@ -23,6 +23,7 @@ Tracking patterns:
 Logic: **Rao-Blackwellized particle filtering** ==implement==> **Bayesian multi-target tracking framework** ==> **optimal multi-target tracker** ==> **perceptual uncertainty** ==> **cognitive limitations**
 ###  Optimal multiple object tracking
 
+
 # [Online Multi-Target Tracking Using Recurrent Neural Networks](https://www.aaai.org/ocs/index.php/AAAI/AAAI17/paper/viewPaper/14184)
 ### Reference
 Milan, A., Rezatofighi, S. H., Dick, A., Reid, I., & Schindler, K. (2017). Online multi-target tracking using recurrent neural networks. _AAAI Conference on Artificial Intelligence, 31_, 4225-4232.
@@ -31,7 +32,7 @@ We present a novel approach to online multi-target tracking based on recurrent n
 
 # [How many objects can you track?: Evidence for a resource-limited attentive tracking mechanism](https://jov.arvojournals.org/article.aspx?articleid=2121950)
 ### Reference
-Alvarez, G. A., & Franconeri, S. L. (2007). How many objects can you track?: Evidence for a resource-limited attentive tracking mechanism. _Journal of Vision, 7_(13):14, 1-10.
+Alvarez, G. A. & Franconeri, S. L. (2007). How many objects can you track?: Evidence for a resource-limited attentive tracking mechanism. _Journal of Vision, 7_(13):14, 1-10.
 ### Abstract
 Much of our interaction with the visual world requires us to isolate some currently important objects from other less important objects. This task becomes more difficult when objects move, or when our field of view moves relative to the world, requiring us to track these objects over space and time. Previous experiments have shown that observers can track a maximum of about 4 moving objects. A natural explanation for this capacity limit is that the visual system is architecturally limited to handling a fixed number of objects at once, a so-called magical number 4 on visual attention. In contrast to this view, Experiment 1 shows that **tracking capacity is not fixed**. At **slow** speeds it is possible to track up to **8** objects, and yet there are **fast** speeds at which only **a single** object can be tracked. Experiment 2 suggests that that the limit on tracking is related to the **spatial resolution of attention**. These findings suggest that the number of objects that can be tracked is primarily set by a flexibly allocated resource, which has important implications for the mechanisms of object tracking and for the relationship between object tracking and other cognitive processes.
 
