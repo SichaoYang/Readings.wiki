@@ -1,9 +1,9 @@
 # To select or to wait? The importance of criterion setting in debates of competitive lexical selection
-### APA citation
+### Reference
 Nozari, N., & Hepner, C. R. (2018). To select or to wait? The importance of criterion setting in debates of competitive lexical selection. _Cognitive Neuropsychology_, 1-15.
-### Original Abstract
+### Abstract
 **Competitive accounts** of lexical selection propose that the activation of competitors slows down the selection of the target. **Non-competitive accounts**, on the other hand, posit that target response latencies are independent of the activation of competing items. In this paper, we propose a **signal detection framework for lexical selection** and show how a flexible selection criterion affects claims of competitive selection. Specifically, we review evidence from neurotypical and brain-damaged speakers and demonstrate that **task goals** and the **state of the production system** determine whether a competitive or a noncompetitive selection profile arises. We end by arguing that there is conclusive evidence for a **flexible criterion** in lexical selection, and that **integrating criterion shifts into models of language production** is critical for evaluating theoretical claims regarding (non-)competitive selection.
-### Debate
+### Introduction
 word production: semantic features --activate--> lexical representations --**select**--> target word  
 
 competitive accounts (semantic interference): competitor activation **slows down** target selection ([Levelt, Roelofs, & Meyer, 1999](https://doi.org/10.1017/S0140525X99001776)).  
